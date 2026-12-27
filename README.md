@@ -35,6 +35,6 @@ its default behaviour. `syncroom setup` calls it with extra options.
 
 ## Releases
 
-`syncroom` is built from the [v0.1.2](https://github.com/tobynwuba/syncroom/releases/tag/v0.1.2)
+`syncroom` is built from the [v0.1.3](https://github.com/tobynwuba/syncroom/releases/tag/v0.1.3)
 release, and `syncroom-owntone` from the [syncroom-29.4.1](https://github.com/tobynwuba/owntone-server/releases/tag/syncroom-29.4.1)
 release of the OwnTone fork.

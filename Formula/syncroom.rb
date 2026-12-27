@@ -1,8 +1,8 @@
 class Syncroom < Formula
   desc "Synchronised multi-room audio for Spotify across AirPlay 2, Chromecast and local output"
   homepage "https://github.com/tobynwuba/syncroom"
-  url "https://github.com/tobynwuba/syncroom/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "5f98304bfee1c33c851d63a39e7f76afdfdd9b41eb3e30429faba793d489a8dd"
+  url "https://github.com/tobynwuba/syncroom/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "2ca5fa7bf1b7b6c39cbe9f0928c2b6af4bd3219927f23318502c11f8c79873a7"
   license "MIT"
 
   depends_on "tobynwuba/tap/syncroom-owntone"
