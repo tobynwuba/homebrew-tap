@@ -9,6 +9,7 @@ Homebrew formulae for [SyncRoom](https://github.com/tobynwuba/syncroom).
 
 ## Install
 
+    brew trust tobynwuba/tap
     brew install tobynwuba/tap/syncroom
     syncroom setup
 
@@ -16,6 +17,10 @@ Homebrew formulae for [SyncRoom](https://github.com/tobynwuba/syncroom).
 password), copies the patched OwnTone and the helpers into `~/audio`, writes
 the LaunchAgents, walks through the Soloist API key and Spotify Connect
 pairing, and writes `~/audio/syncroom-config.json`.
+
+Homebrew refuses to load formulae from a tap it does not trust. If
+`brew install` stops with an untrusted tap error, run `brew trust tobynwuba/tap`
+once, then install again.
 
 After `brew upgrade syncroom`, run `syncroom setup` again. Existing config,
 the OwnTone config and database, and the Soloist pairing are kept, and services
